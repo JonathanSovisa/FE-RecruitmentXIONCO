@@ -1,6 +1,6 @@
-# App Starter Project with Webpack
+# Tugas Untuk Pendukung Recruitment Joso di XIONCO
 
-Proyek ini adalah setup dasar untuk aplikasi web yang menggunakan webpack untuk proses bundling, Babel untuk transpile JavaScript, serta mendukung proses build dan serving aplikasi.
+Proyek ini adalah setup dasar untuk aplikasi web yang menggunakan webpack untuk proses bundling, Babel untuk transpile JavaScript, serta mendukung proses build dan serving aplikasi. Aplikasi berbasis web ini berupa input pembelian/pencatatan transaksi pembelian produk yang dicatat oleh admin, sedangkan cancel pembelian adalah pembatalan transaksi dengan mengembalikan stok tanpa menghapus data.
 
 ## Table of Contents
 
